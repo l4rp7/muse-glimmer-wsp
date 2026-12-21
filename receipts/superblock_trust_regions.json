@@ -1,0 +1,80 @@
+{
+  "superblock_00_L00_L03": {
+    "params_B": 1.936,
+    "mean_stable_rank": 296.15,
+    "max_outlier_ratio": 94.67,
+    "recommended_trust_region_tau": 0.0075
+  },
+  "superblock_01_L04_L07": {
+    "params_B": 1.936,
+    "mean_stable_rank": 370.62,
+    "max_outlier_ratio": 99.88,
+    "recommended_trust_region_tau": 0.0075
+  },
+  "superblock_02_L08_L11": {
+    "params_B": 1.936,
+    "mean_stable_rank": 483.48,
+    "max_outlier_ratio": 75.24,
+    "recommended_trust_region_tau": 0.00797
+  },
+  "superblock_03_L12_L15": {
+    "params_B": 1.936,
+    "mean_stable_rank": 538.52,
+    "max_outlier_ratio": 60.62,
+    "recommended_trust_region_tau": 0.0231
+  },
+  "superblock_04_L16_L19": {
+    "params_B": 1.936,
+    "mean_stable_rank": 561.63,
+    "max_outlier_ratio": 56.1,
+    "recommended_trust_region_tau": 0.02495
+  },
+  "superblock_05_L20_L23": {
+    "params_B": 1.936,
+    "mean_stable_rank": 651.25,
+    "max_outlier_ratio": 45.41,
+    "recommended_trust_region_tau": 0.03083
+  },
+  "superblock_06_L24_L27": {
+    "params_B": 1.936,
+    "mean_stable_rank": 666.84,
+    "max_outlier_ratio": 55.45,
+    "recommended_trust_region_tau": 0.02525
+  },
+  "superblock_07_L28_L31": {
+    "params_B": 1.936,
+    "mean_stable_rank": 716.92,
+    "max_outlier_ratio": 59.02,
+    "recommended_trust_region_tau": 0.02372
+  },
+  "superblock_08_L32_L35": {
+    "params_B": 1.936,
+    "mean_stable_rank": 689.64,
+    "max_outlier_ratio": 67.77,
+    "recommended_trust_region_tau": 0.02066
+  },
+  "superblock_09_L36_L39": {
+    "params_B": 1.936,
+    "mean_stable_rank": 736.31,
+    "max_outlier_ratio": 66.15,
+    "recommended_trust_region_tau": 0.02116
+  },
+  "superblock_10_L40_L43": {
+    "params_B": 1.936,
+    "mean_stable_rank": 887.06,
+    "max_outlier_ratio": 38.42,
+    "recommended_trust_region_tau": 0.03644
+  },
+  "superblock_11_L44_L47": {
+    "params_B": 1.936,
+    "mean_stable_rank": 650.37,
+    "max_outlier_ratio": 44.67,
+    "recommended_trust_region_tau": 0.03134
+  },
+  "superblock_12_L48_L51": {
+    "params_B": 1.936,
+    "mean_stable_rank": 651.28,
+    "max_outlier_ratio": 56.44,
+    "recommended_trust_region_tau": 0.01417
+  }
+}
