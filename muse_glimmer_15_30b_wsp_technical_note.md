@@ -59,8 +59,17 @@ After catching and fixing a Shard-1 host-RAM OOM (`lm_head.weight` FP32 expansio
 
 ---
 
-## 5. Stacked Synergy Verification (Phase 5 — Live on TPU v5e-8)
+## 5. Stacked Synergy Verification (Phase 5 — `COMPLETE` on TPU v5e-8, 52/52 Wins)
 
-- **Kernel:** `shlok071/muse-glimmer-1-5-30b-wsp-p5-stacked-verify` (`RUNNING` on TPU v5e-8).
-- **Protocol:** Direct 4-arm comparison across all 52 `down_proj` layers: `Stock` vs. `PQ-BA-WSC Only` vs. `Perm-G256-WSP Only` vs. **`Perm-G256-WSP → PQ-BA-WSC` Stacked**.
+Direct 4-arm comparison across all **52 `down_proj` layers** (19.54 min on Kaggle TPU v5e-8):
+
+| Arm | Mean `down_proj` INT4-G256 MSE Drop | Peak Layer (`L51`) | Wins vs. Both Individuals |
+| :--- | :---: | :---: | :---: |
+| **PQ-BA-WSC Only** | `+2.470%` | `+2.847%` | — |
+| **Perm-G256-WSP Only** | `+4.573%` | `+13.712%` | — |
+| **`Perm-G256-WSP → PQ-BA-WSC` Stacked** | **`+5.910%`** | **`+15.221%`** | **52 / 52 (100%)** |
+
+- **Top Stacked Layers:** `L51` (`+15.221%`), `L4` (`+10.664%`), `L2` (`+10.055%`), `L0` (`+9.917%`), `L5` (`+9.661%`), `L20` (`+8.359%`).
+- **Lowest Layer (`L45`):** still improved by **`+2.152%`** (0 regressions).
+- **SHA-256 Receipt:** `35750e7e07bc0d68f137b901516ff7d400329980f090773c5c7c23b44cf8e984`
 - **Deployment:** Run `apply_wsp_patch.py` to materialize the stacked BF16 checkpoint in <2 GB RAM.
