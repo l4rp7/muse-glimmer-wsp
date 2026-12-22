@@ -41,3 +41,21 @@ Live forward-pass contrast-pair probing and held-out evaluation on `meta-models/
 | `p6v2_neg_12.0` | `-12.0` | 10/12 (83.3%) | 10/12 (83.3%) | 0 | 289.67 | 297.5 | 1059.3 |
 
 *Statistical note:* At `N=12` under official stochastic sampling (`temp=1.0`), single-seed accuracy carries ~±8% sampling variance. `p6_behavioral_wsp_delta.safetensors` (`599 KB`, SHA-256 `81722f3e8103ff29beff35a349ac7e2a19e7c7d3b7559db522a6722cfffc29d4`) is shipped as an **opt-in behavioral module** (`--behavioral-delta`), cleanly decoupled from the deterministic Phases 2+3+5 structural stack (`+5.910%` mean / `+15.221%` max INT4-G256 MSE drop on 52/52 layers).
+
+---
+
+## Phase 7 (`v1.2.0`): 3-Seed Validation, Zero-Contrast `SELFWRITE`, & Decoding-Reach Control
+
+Executed on `meta-models/Muse-Glimmer-1.5-30B` (INT4 across 2×Tesla T4, 144 live 30B rollouts across seeds `[2026, 2027, 2028]`). All artifacts and SHA-256 receipts are in [`results/phase7/`](results/phase7/).
+
+| Configuration | Steering / Effort | Avg Acc @ 3 | Pass @ 3 | Clean-EOS | Avg Tokens | Echo Traps | Held-Out Seeds (`2027+2028`) |
+|---|---|---:|---:|---:|---:|---:|---|
+| `stock_medium` | `effort=medium`, `alpha=0` | `77.78%` (±3.93%) | `10/12` | `77.78%` | `270.06` | `0/36` | — |
+| **`p6v2_neg_8.0`** | `effort=medium`, `alpha=-8.0` (599 KB delta) | **`88.89%`** (±3.93%, **+11.11 pp**) | **`11/12`** | **`88.89%`** | `262.89` | **`0/36`** | **`91.67%`** (won 3/3 seeds; rescued `sci_2`) |
+| `p7_selfwrite_gen1` | Self-traced (Seed 2026, 0 contrast pairs) | `80.55%` | `10/12` | — | — | `0/36` | `83.33%` (`+4.17 pp` vs `79.16%`) |
+| `decoding_control_low` | `effort=low`, 0 weight edits | `94.45%` | `12/12` | `91.67%` | `120.25` | — | `0` beyond-decoding-reach problems (`arXiv:2611.38097` replicated at 30B) |
+
+### Phase 7 SHA-256 Receipts
+- `results/phase7/p7_selfwrite_delta.safetensors`: `c1dba202e4790108b672192932c43e184ce1d576c060712751ee05df2af9cda0`
+- `results/phase7/p7_selfwrite_reach_summary.json`: `7b6f1420e097a7ca83b527546799557815df3dd3d5a930522cde06bfc914fc7b`
+- `results/phase7/p7_all_transcripts.json`: `c5d5aa52863c4e8ead344f6228b65ef6ac83ef74f57f8d201401ddd110a6a22d`
