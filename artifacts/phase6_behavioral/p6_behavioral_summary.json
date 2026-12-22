@@ -1,0 +1,131 @@
+{
+  "phase": "Phase 6 v2 \u2014 Sign-Flip Behavioral WSP Sweep on L48-L51 Control Manifold",
+  "model": "meta-models/Muse-Glimmer-1.5-30B-INT4",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 64
+  },
+  "sanity_check": {
+    "answer": "31",
+    "clean_eos": true,
+    "tokens": 38
+  },
+  "probe_geometry": {
+    "L48": {
+      "gate_proj_stable_rank_int4": 8.729,
+      "gate_proj_frob_norm": 32.168,
+      "bloat_dir_norm_gate": 15.5622,
+      "bloat_dir_top16_manifold_capture": 0.7304,
+      "bloat_dir_top32_manifold_capture": 0.7892,
+      "anti_echo_orthogonal_retention_gate": 0.7938,
+      "anti_echo_orthogonal_retention_mlp": 0.8144,
+      "unit_alpha_rel_frob_gate": 0.002,
+      "unit_alpha_rel_frob_mlp": 0.001
+    },
+    "L49": {
+      "gate_proj_stable_rank_int4": 9.004,
+      "gate_proj_frob_norm": 32.161,
+      "bloat_dir_norm_gate": 14.8926,
+      "bloat_dir_top16_manifold_capture": 0.5587,
+      "bloat_dir_top32_manifold_capture": 0.6713,
+      "anti_echo_orthogonal_retention_gate": 0.8896,
+      "anti_echo_orthogonal_retention_mlp": 0.7757,
+      "unit_alpha_rel_frob_gate": 0.002,
+      "unit_alpha_rel_frob_mlp": 0.001
+    },
+    "L50": {
+      "gate_proj_stable_rank_int4": 10.656,
+      "gate_proj_frob_norm": 32.155,
+      "bloat_dir_norm_gate": 10.1917,
+      "bloat_dir_top16_manifold_capture": 0.7654,
+      "bloat_dir_top32_manifold_capture": 0.7902,
+      "anti_echo_orthogonal_retention_gate": 0.7997,
+      "anti_echo_orthogonal_retention_mlp": 0.814,
+      "unit_alpha_rel_frob_gate": 0.002,
+      "unit_alpha_rel_frob_mlp": 0.001
+    },
+    "L51": {
+      "gate_proj_stable_rank_int4": 8.431,
+      "gate_proj_frob_norm": 32.142,
+      "bloat_dir_norm_gate": 8.7624,
+      "bloat_dir_top16_manifold_capture": 0.619,
+      "bloat_dir_top32_manifold_capture": 0.7308,
+      "anti_echo_orthogonal_retention_gate": 0.8922,
+      "anti_echo_orthogonal_retention_mlp": 0.8299,
+      "unit_alpha_rel_frob_gate": 0.002,
+      "unit_alpha_rel_frob_mlp": 0.001
+    }
+  },
+  "selected_arm": "p6v2_neg_8.0",
+  "selected_alpha": -8.0,
+  "token_delta_vs_stock_pct": -2.77,
+  "arms": {
+    "stock": {
+      "arm": "stock",
+      "alpha": 0.0,
+      "accuracy": 0.75,
+      "correct_count": 9,
+      "total_prompts": 12,
+      "clean_eos_rate": 0.75,
+      "echo_trap_count": 0,
+      "mean_total_tokens": 271.08,
+      "median_total_tokens": 301.5,
+      "mean_reasoning_chars": 978.8,
+      "eval_seconds": 1310.4
+    },
+    "p6v2_neg_2.5": {
+      "arm": "p6v2_neg_2.5",
+      "alpha": -2.5,
+      "accuracy": 0.8333,
+      "correct_count": 10,
+      "total_prompts": 12,
+      "clean_eos_rate": 0.8333,
+      "echo_trap_count": 0,
+      "mean_total_tokens": 275.67,
+      "median_total_tokens": 315.0,
+      "mean_reasoning_chars": 999.0,
+      "eval_seconds": 1310.3
+    },
+    "p6v2_neg_5.0": {
+      "arm": "p6v2_neg_5.0",
+      "alpha": -5.0,
+      "accuracy": 0.75,
+      "correct_count": 9,
+      "total_prompts": 12,
+      "clean_eos_rate": 0.6667,
+      "echo_trap_count": 0,
+      "mean_total_tokens": 289.58,
+      "median_total_tokens": 308.0,
+      "mean_reasoning_chars": 1050.2,
+      "eval_seconds": 1309.8
+    },
+    "p6v2_neg_8.0": {
+      "arm": "p6v2_neg_8.0",
+      "alpha": -8.0,
+      "accuracy": 0.8333,
+      "correct_count": 10,
+      "total_prompts": 12,
+      "clean_eos_rate": 0.8333,
+      "echo_trap_count": 0,
+      "mean_total_tokens": 263.58,
+      "median_total_tokens": 280.0,
+      "mean_reasoning_chars": 915.3,
+      "eval_seconds": 1310.7
+    },
+    "p6v2_neg_12.0": {
+      "arm": "p6v2_neg_12.0",
+      "alpha": -12.0,
+      "accuracy": 0.8333,
+      "correct_count": 10,
+      "total_prompts": 12,
+      "clean_eos_rate": 0.8333,
+      "echo_trap_count": 0,
+      "mean_total_tokens": 289.67,
+      "median_total_tokens": 297.5,
+      "mean_reasoning_chars": 1059.3,
+      "eval_seconds": 1310.6
+    }
+  },
+  "total_runtime_seconds": 6951.9
+}

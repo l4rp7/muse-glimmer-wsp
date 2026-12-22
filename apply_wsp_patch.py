@@ -75,6 +75,22 @@ def pq_ba_wsc_apply_inplace(w_bf16: torch.Tensor, tau: float, group_size: int = 
     return out
 
 
+
+def apply_phase6_behavioral_delta(key: str, w_f32, beh_deltas: dict, alpha: float):
+    """Apply optional Phase 6 rank-1 state-gated oblique edit to L48-L51 gate_proj / down_proj."""
+    if not beh_deltas or alpha == 0.0:
+        return w_f32
+    for l in (48, 49, 50, 51):
+        if key == f"model.language_model.layers.{l}.self_attn.gate_proj.weight":
+            u = beh_deltas[f"L{l}.self_attn.gate_proj.delta_u"].float()
+            v = beh_deltas[f"L{l}.self_attn.gate_proj.delta_v"].float()
+            return w_f32 + (alpha * (u @ v.t()))
+        if key == f"model.language_model.layers.{l}.mlp.down_proj.weight":
+            u = beh_deltas[f"L{l}.mlp.down_proj.delta_u"].float()
+            v = beh_deltas[f"L{l}.mlp.down_proj.delta_v"].float()
+            return w_f32 + ((alpha * 0.5) * (u @ v.t()))
+    return w_f32
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src_dir", required=True)

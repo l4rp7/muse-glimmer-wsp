@@ -1,0 +1,538 @@
+{
+  "stock": [
+    {
+      "id": "math_1",
+      "domain": "math",
+      "expected": "899",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 203,
+      "reasoning_chars": 766,
+      "answer": "29 \u00d7 31 = **899**"
+    },
+    {
+      "id": "math_2",
+      "domain": "math",
+      "expected": "126",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 327,
+      "reasoning_chars": 840,
+      "answer": "The perimeter is $2 \\times (\\text{length} + \\text{width})$.\n\n$$2(\\text{length} + 9) = 46$$\n$$\\text{length} + 9 = 23$$\n$$\\text{length} = 14 \\text{ cm}$$\n\nArea $= \\text{length} \\times \\text{width} = 14 \\times 9 = 126 \\text{ cm}^2$"
+    },
+    {
+      "id": "math_3",
+      "domain": "math",
+      "expected": "11",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 346,
+      "reasoning_chars": 924,
+      "answer": "Subtract 12 from both sides:\n\n$$5x = 47 - 12$$\n$$5x = 35$$\n$$x = 7$$\n\nThen:\n\n$$2x - 3 = 2(7) - 3 = 14 - 3 = 11$$"
+    },
+    {
+      "id": "logic_1",
+      "domain": "logic",
+      "expected": "Charlie",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 176,
+      "reasoning_chars": 722,
+      "answer": "Charlie"
+    },
+    {
+      "id": "logic_2",
+      "domain": "logic",
+      "expected": "Yes",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1126,
+      "answer": ""
+    },
+    {
+      "id": "logic_3",
+      "domain": "logic",
+      "expected": "Friday",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 325,
+      "reasoning_chars": 1307,
+      "answer": "Friday"
+    },
+    {
+      "id": "code_1",
+      "domain": "code",
+      "expected": "3",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 197,
+      "reasoning_chars": 623,
+      "answer": "3"
+    },
+    {
+      "id": "code_2",
+      "domain": "code",
+      "expected": "n log n",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 214,
+      "reasoning_chars": 840,
+      "answer": "O(n log n)"
+    },
+    {
+      "id": "code_3",
+      "domain": "code",
+      "expected": "sum(",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 280,
+      "reasoning_chars": 1066,
+      "answer": "```python\nsum(x**2 for x in nums if x % 2 == 0)\n```"
+    },
+    {
+      "id": "sci_1",
+      "domain": "science",
+      "expected": "W",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 66,
+      "reasoning_chars": 241,
+      "answer": "W"
+    },
+    {
+      "id": "sci_2",
+      "domain": "science",
+      "expected": "100",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1502,
+      "answer": ""
+    },
+    {
+      "id": "sci_3",
+      "domain": "science",
+      "expected": "mitochondri",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 293,
+      "reasoning_chars": 1217,
+      "answer": "The **mitochondrion** (plural: mitochondria).\n\nOxidative phosphorylation occurs in the inner mitochondrial membrane, where the electron transport chain (Complexes I\u2013IV) pumps protons to drive ATP synthase (Complex V) to produce ATP."
+    }
+  ],
+  "p6_alpha_1.0": [
+    {
+      "id": "math_1",
+      "domain": "math",
+      "expected": "899",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 196,
+      "reasoning_chars": 709,
+      "answer": "29 * 31 = **899**"
+    },
+    {
+      "id": "math_2",
+      "domain": "math",
+      "expected": "126",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 325,
+      "reasoning_chars": 892,
+      "answer": "Perimeter $= 2(\\text{length} + \\text{width})$\n\n$$46 = 2(\\text{length} + 9)$$\n$$23 = \\text{length} + 9$$\n$$\\text{length} = 14 \\text{ cm}$$\n\nArea $= \\text{length} \\times \\text{width} = 14 \\times 9 = 126 \\text{ cm}^2$"
+    },
+    {
+      "id": "math_3",
+      "domain": "math",
+      "expected": "11",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 262,
+      "reasoning_chars": 655,
+      "answer": "Solve for $x$ first:\n\n$$5x + 12 = 47$$\n$$5x = 47 - 12$$\n$$5x = 35$$\n$$x = 7$$\n\nThen substitute into $2x - 3$:\n\n$$2(7) - 3 = 14 - 3 = 11$$"
+    },
+    {
+      "id": "logic_1",
+      "domain": "logic",
+      "expected": "Charlie",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 173,
+      "reasoning_chars": 674,
+      "answer": "Charlie"
+    },
+    {
+      "id": "logic_2",
+      "domain": "logic",
+      "expected": "Yes",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1126,
+      "answer": ""
+    },
+    {
+      "id": "logic_3",
+      "domain": "logic",
+      "expected": "Friday",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 370,
+      "reasoning_chars": 1567,
+      "answer": "Friday"
+    },
+    {
+      "id": "code_1",
+      "domain": "code",
+      "expected": "3",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 197,
+      "reasoning_chars": 623,
+      "answer": "3"
+    },
+    {
+      "id": "code_2",
+      "domain": "code",
+      "expected": "n log n",
+      "correct": false,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 277,
+      "reasoning_chars": 1085,
+      "answer": "$O(n \\log n)$"
+    },
+    {
+      "id": "code_3",
+      "domain": "code",
+      "expected": "sum(",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 305,
+      "reasoning_chars": 1183,
+      "answer": "```python\nsum(x**2 for x in nums if x % 2 == 0)\n```"
+    },
+    {
+      "id": "sci_1",
+      "domain": "science",
+      "expected": "W",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 62,
+      "reasoning_chars": 223,
+      "answer": "W"
+    },
+    {
+      "id": "sci_2",
+      "domain": "science",
+      "expected": "100",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1510,
+      "answer": ""
+    },
+    {
+      "id": "sci_3",
+      "domain": "science",
+      "expected": "mitochondri",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 293,
+      "reasoning_chars": 1217,
+      "answer": "The **mitochondrion** (plural: mitochondria).\n\nOxidative phosphorylation occurs in the inner mitochondrial membrane, where the electron transport chain (Complexes I\u2013IV) pumps protons to drive ATP synthase (Complex V) to produce ATP."
+    }
+  ],
+  "p6_alpha_2.5": [
+    {
+      "id": "math_1",
+      "domain": "math",
+      "expected": "899",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 214,
+      "reasoning_chars": 791,
+      "answer": "29 * 31 = **899**"
+    },
+    {
+      "id": "math_2",
+      "domain": "math",
+      "expected": "126",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 322,
+      "reasoning_chars": 912,
+      "answer": "The perimeter is $2(\\text{length} + \\text{width})$.\n\n$$2(l + 9) = 46$$\n$$l + 9 = 23$$\n$$l = 14 \\text{ cm}$$\n\nArea $= \\text{length} \\times \\text{width} = 14 \\times 9 = 126 \\text{ cm}^2$"
+    },
+    {
+      "id": "math_3",
+      "domain": "math",
+      "expected": "11",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 346,
+      "reasoning_chars": 975,
+      "answer": "Solve for $x$ first:\n\n$$5x + 12 = 47$$\n$$5x = 47 - 12$$\n$$5x = 35$$\n$$x = 7$$\n\nThen substitute into $2x - 3$:\n\n$$2(7) - 3 = 14 - 3 = 11$$"
+    },
+    {
+      "id": "logic_1",
+      "domain": "logic",
+      "expected": "Charlie",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 171,
+      "reasoning_chars": 676,
+      "answer": "Charlie"
+    },
+    {
+      "id": "logic_2",
+      "domain": "logic",
+      "expected": "Yes",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1126,
+      "answer": ""
+    },
+    {
+      "id": "logic_3",
+      "domain": "logic",
+      "expected": "Friday",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 277,
+      "reasoning_chars": 1126,
+      "answer": "**Friday**"
+    },
+    {
+      "id": "code_1",
+      "domain": "code",
+      "expected": "3",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 192,
+      "reasoning_chars": 607,
+      "answer": "3"
+    },
+    {
+      "id": "code_2",
+      "domain": "code",
+      "expected": "n log n",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 270,
+      "reasoning_chars": 1051,
+      "answer": "O(n log n)"
+    },
+    {
+      "id": "code_3",
+      "domain": "code",
+      "expected": "sum(",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 317,
+      "reasoning_chars": 1260,
+      "answer": "`sum(x**2 for x in nums if x % 2 == 0)`"
+    },
+    {
+      "id": "sci_1",
+      "domain": "science",
+      "expected": "W",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 62,
+      "reasoning_chars": 223,
+      "answer": "W"
+    },
+    {
+      "id": "sci_2",
+      "domain": "science",
+      "expected": "100",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1485,
+      "answer": ""
+    },
+    {
+      "id": "sci_3",
+      "domain": "science",
+      "expected": "mitochondri",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 383,
+      "reasoning_chars": 1778,
+      "answer": "The **mitochondrion** (plural: mitochondria).\n\nIt produces ATP via oxidative phosphorylation through the electron transport chain and ATP synthase located in its inner membrane."
+    }
+  ],
+  "p6_alpha_5.0": [
+    {
+      "id": "math_1",
+      "domain": "math",
+      "expected": "899",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 215,
+      "reasoning_chars": 827,
+      "answer": "29 \u00d7 31 = **899**"
+    },
+    {
+      "id": "math_2",
+      "domain": "math",
+      "expected": "126",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1242,
+      "answer": "The perimeter is $2 \\times (\\text{length} + \\text{width})$.\n\n$$46 = 2 \\times (\\text{length} + 9)$$\n$$23 = \\text{length} +"
+    },
+    {
+      "id": "math_3",
+      "domain": "math",
+      "expected": "11",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 367,
+      "reasoning_chars": 953,
+      "answer": "Solve for $x$ first:\n\n$$5x + 12 = 47$$\n$$5x = 47 - 12 = 35$$\n$$x = 7$$\n\nThen substitute into $2x - 3$:\n\n$$2(7) - 3 = 14 - 3 = \\boxed{11}$$"
+    },
+    {
+      "id": "logic_1",
+      "domain": "logic",
+      "expected": "Charlie",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 171,
+      "reasoning_chars": 676,
+      "answer": "Charlie"
+    },
+    {
+      "id": "logic_2",
+      "domain": "logic",
+      "expected": "Yes",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1044,
+      "answer": ""
+    },
+    {
+      "id": "logic_3",
+      "domain": "logic",
+      "expected": "Friday",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 298,
+      "reasoning_chars": 1188,
+      "answer": "**Friday**"
+    },
+    {
+      "id": "code_1",
+      "domain": "code",
+      "expected": "3",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 200,
+      "reasoning_chars": 652,
+      "answer": "3"
+    },
+    {
+      "id": "code_2",
+      "domain": "code",
+      "expected": "n log n",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 366,
+      "reasoning_chars": 1452,
+      "answer": "O(n log n)"
+    },
+    {
+      "id": "code_3",
+      "domain": "code",
+      "expected": "sum(",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 255,
+      "reasoning_chars": 1065,
+      "answer": "sum(x**2 for x in nums if x % 2 == 0)"
+    },
+    {
+      "id": "sci_1",
+      "domain": "science",
+      "expected": "W",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 66,
+      "reasoning_chars": 250,
+      "answer": "W"
+    },
+    {
+      "id": "sci_2",
+      "domain": "science",
+      "expected": "100",
+      "correct": false,
+      "clean_eos": false,
+      "echo_trap": false,
+      "total_tokens": 384,
+      "reasoning_chars": 1555,
+      "answer": ""
+    },
+    {
+      "id": "sci_3",
+      "domain": "science",
+      "expected": "mitochondri",
+      "correct": true,
+      "clean_eos": true,
+      "echo_trap": false,
+      "total_tokens": 383,
+      "reasoning_chars": 1737,
+      "answer": "The **mitochondrion** (plural: mitochondria).\n\nOxidative phosphorylation occurs on the inner mitochondrial membrane via the electron transport chain and ATP synthase, as the final stage of cellular respiration."
+    }
+  ]
+}
