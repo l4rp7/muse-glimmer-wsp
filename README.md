@@ -1,4 +1,4 @@
-# Muse-Glimmer-1.5-30B Zero-Training Weight-Space Programming (WSP) Bundle v1.0
+# Muse-Glimmer-1.5-30B Zero-Training Weight-Space Programming (WSP) Bundle v1.2.0
 
 Reproducible zero-training Weight-Space Programming (WSP) toolkit, portable `.safetensors` patches, and SHA-256 Kaggle TPU v5e-8 / T4x2 receipts for `meta-models/Muse-Glimmer-1.5-30B` (29.78B dense).
 
